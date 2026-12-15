@@ -1,0 +1,42 @@
+{
+  "mask": {
+   "on": 1,
+   "size": 100,
+   "feather": 100
+  },
+  "light": {
+   "on": 1,
+   "amt": 60,
+   "keep": 30
+  },
+  "white": {
+   "on": 1,
+   "wb": 75,
+   "dy": 75,
+   "mid": 50,
+   "pink": 25
+  },
+  "smooth": {
+   "on": 1,
+   "amt": 100,
+   "rad": 100,
+   "tex": 40
+  },
+  "blem": {
+   "on": 1,
+   "spot": 52,
+   "red": 52,
+   "dark": 80
+  },
+  "shine": {
+   "on": 1,
+   "amt": 60,
+   "thr": 30
+  },
+  "lip": {
+   "on": 1,
+   "amt": 50,
+   "hue": 49,
+   "even": 49
+  }
+ }
